@@ -28,7 +28,7 @@ $70B wedding industry in the US, with 2.2M weddings annually. Initial focus on V
 Solo founder with CS/Math background + event planning experience. Built venue management systems and organized multiple cultural events.
 
 #### Ask
-Looking for $500K to expand venue partnerships and develop premium features. Currently have $50K committed from angel investors.
+Looking for $500K to expand venue partnerships and develop premium features.
 
 ## 🌟 Features
 - **No App Download Required**: Access via QR code scanning
